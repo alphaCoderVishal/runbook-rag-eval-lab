@@ -1,0 +1,6 @@
+[
+  {"id": "deploy-rollback", "text": "If a deployment fails three consecutive health probes, roll back to the last healthy image and record the release ID in the incident log."},
+  {"id": "queue-backlog", "text": "For a queue backlog, check consumer lag and dead letter count. Scale workers only if the downstream database has available capacity."},
+  {"id": "certificate-expiry", "text": "Renew an expiring TLS certificate at least fourteen days before expiry. Verify the new certificate chain from a clean client after rotation."},
+  {"id": "database-restore", "text": "Run a database restore drill monthly. Recover into an isolated staging instance and verify table counts and a sample of recent transactions."}
+]
